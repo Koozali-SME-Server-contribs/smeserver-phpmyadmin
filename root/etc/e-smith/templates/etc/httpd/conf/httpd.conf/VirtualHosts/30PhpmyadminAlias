@@ -1,0 +1,21 @@
+#
+# 30phpmyadmin
+#
+
+{
+    $haveSSL = (exists ${modSSL}{status} and ${modSSL}{status} eq "enabled") ?  'yes' : 'no';
+    my $adminaccess = ($phpmyadmin{'adminaccess'} || 'enabled');
+    my $multiaccess = ($phpmyadmin{'multiaccess'} || 'disabled');
+
+    if (($port eq $httpPort) && ($haveSSL eq 'yes')  && ("$adminaccess" eq "enabled" || "$multiaccess" eq "enabled"))
+        {
+            $OUT .= "    RewriteRule ^/phpmyadmin(/.*|\$)    https://%{HTTP_HOST}/phpmyadmin\$1 [L,R]\n";
+        }
+
+
+    if (($port eq $httpPort) && ($haveSSL eq 'yes') && ( "$multiaccess" eq "enabled"))
+        {
+            $OUT .= "    RewriteRule ^/phpmyadmin-multi(/.*|\$)    https://%{HTTP_HOST}/phpmyadmin-multi\$1 [L,R]\n";
+        }
+}
+

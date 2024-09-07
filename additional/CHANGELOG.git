@@ -1,0 +1,206 @@
+commit 5d981280e523b46482b803789acd271096e42773
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri Oct 3 22:31:08 2014 +0200
+
+    * Sun Sep 28 2014 stephane de labrusse <stephdl@de-labrusse.fr> 4.0.10.2-2.sme
+    - added a tmp folder other that the /tmp [SME:8577]
+    - added some db values to adjust php limits (PostMaxSize,UploadMaxSize,MemoryLimit)
+
+commit 72a13ec2c8ea3fa549a5102002e6bc1f3656860a
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 21:42:11 2014 +0200
+
+    spec work
+
+commit 501de9db9157a84e49597ba6fd359da06a127d3b
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 21:24:52 2014 +0200
+
+    spec work
+
+commit 4be1acae8a21eb669eb8692f0f7ab86883c104f5
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 21:05:19 2014 +0200
+
+    Near to release
+
+commit 550e9618324b6e53a4698e924c254e5f21e8ccb2
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 20:11:58 2014 +0200
+
+    Revert "wip"
+    
+    This reverts commit ef0e85e07496df5998703c5deef62ce3fb59761f.
+
+commit ef0e85e07496df5998703c5deef62ce3fb59761f
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 19:31:28 2014 +0200
+
+    wip
+
+commit 6f46ba191e6b4820c35080b31021ea69bae487eb
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 19:15:34 2014 +0200
+
+    wip
+
+commit b94b589280793958ba8d5c77b4409bf0ac7f8696
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 19:00:57 2014 +0200
+
+    createlinks
+
+commit c6b4ada66578e8210a70b9b956dfefbbd60e25e3
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 18:48:04 2014 +0200
+
+    wip
+
+commit f9044a273e275862b82298c53b64ee32bdd4af5f
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 18:13:36 2014 +0200
+
+    mysqli
+
+commit c3dd4c8483a55cd71315d11c1d9da4eaeea7a88f
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 18:11:23 2014 +0200
+
+    mysqli
+
+commit 3f8ee16f2323d089819aae9451a5b6f8b6c45fc7
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 16:34:10 2014 +0200
+
+    spec work on phpmyadmin template
+
+commit f0650af79f28b1d86cbc0fcd3312d98511abac97
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 16:08:56 2014 +0200
+
+    spec work for sql init
+
+commit 8b14a90e3df00d76789ca9f00bc38ceb3ed3d8c7
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 16:06:12 2014 +0200
+
+    spec work for sql init
+
+commit b41fb7e06b86cfff25f6e451b16e655bc0872c21
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 15:55:08 2014 +0200
+
+    spec work for sql init
+
+commit 6b2e2c06dae2a9dfe77fff229621aa3de81353e1
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 15:50:58 2014 +0200
+
+    spec work for sql init
+
+commit 24bfd34914a9f839d334355052d2da4e56e94f08
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 15:42:16 2014 +0200
+
+    spec work for sql init
+
+commit 31c7d61ac8c355e436d6d1f95ff5be4b4891da21
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun Sep 28 15:15:35 2014 +0200
+
+    added new Pma users and work on httpd template
+
+commit 461d5918e92a6e8fcd6f229de75365b4fd2dfa5b
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Wed Sep 24 22:10:58 2014 +0200
+
+    devel
+
+commit d0ff6302e0d502f6475eaaf05458f98baff8b70e
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Wed Sep 24 18:46:46 2014 +0200
+
+    * Wed Sep 24 2014 stephane de labrusse <stephdl@de-labrusse.fr> 4.0.10.1-1.sme
+    - add memory value up to 500M
+    - add php upload/post up to 100M
+    - add session.use_trans_sid 0
+    - directory scripts removed of httpd templates
+    - VersionCheck is off now
+
+commit 68eb9c29c19d63ec5dba51930efb45de5da83049
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Mon Aug 4 21:45:43 2014 +0200
+
+    readme
+
+commit 1c7baf13b941928ce5faaee94b5e2276ffcc3a30
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Thu Jun 19 22:56:34 2014 +0200
+
+    change path of templates.metadata
+
+commit c13f6c4868c48c2e357860c565d5558075c5a6bd
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Thu Jun 19 22:49:21 2014 +0200
+
+    added event console-save
+
+commit 86bc12d61ab1ff36651e99c4852a5e1f12479043
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Wed May 28 12:03:06 2014 +0200
+
+    modified version accordingly to phpmyadmin version
+
+commit 369dc22d1bd77a31f0145715c13f0ec75eede473
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Wed May 28 11:49:53 2014 +0200
+
+    added some http denial access
+
+commit c3c3f7dfc1f58216bf4e833e249c9fe9d128b0d5
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Sun May 25 14:17:14 2014 +0200
+
+    Update createlinks
+
+commit 36d93e9816a00cd84f67c91892c91afa227471a7
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Mon May 19 10:17:36 2014 +0200
+
+    removing patchs
+
+commit 3da6bb4b509bc4ad7b3c735405b4fd17724e870d
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Mon May 19 10:14:04 2014 +0200
+
+    first release to sme9
+
+commit 66d72d7f8a22a1bb043e2d284c6a2eb94088718c
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri May 2 14:51:28 2014 -0700
+
+    Initial commit
+
+commit 2d32d391adef317e717a2202676b9e064c408139
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri May 2 23:30:18 2014 +0200
+
+    specfile modification
+
+commit 31ee0bddca6bfadb3c9dba2d3a5abe76e1a54f1d
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri May 2 23:09:50 2014 +0200
+
+    specfile modification
+
+commit f608d3e29c4ef2d4f222becbd89b7af6c5f3c502
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri May 2 23:06:09 2014 +0200
+
+    specfile modification
+
+commit 3d833f0a8338370120be9551b988a3f0577965d1
+Author: Stephane de Labrusse <stephdl@de-labrusse.fr>
+Date:   Fri May 2 22:58:25 2014 +0200
+
+    initial release
