@@ -6,7 +6,7 @@ Summary: phpMyAdmin for SME Server
 %define name smeserver-phpmyadmin
 Name: %{name}
 %define version 4.0.10.2
-%define release 15
+%define release 16
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -15,12 +15,12 @@ Source: %{name}-%{version}.tar.xz
 URL: http://www.phpmyadmin.net/ 
 BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildArchitectures: noarch
-Requires: e-smith-base
+Requires: smeserver-base
 Requires: phpMyAdmin >= 4.4.15.10
-Requires: e-smith-release >= 10.0
-Requires: e-smith-apache >= 2.6.0-19
+Requires: smeserver-release >= 10.0
+Requires: smeserver-apache >= 2.6.0-19
 Obsoletes: phpmyadmin,phpMyAdmin3
-BuildRequires: e-smith-devtools
+BuildRequires: smeserver-devtools
 Obsoletes: e-smith-phpmyadmin
 Obsoletes: smeserver-phpmyadmin <= 3.5.2.2-1
 Obsoletes: smeserver-phpmyadmin-multiuser
@@ -31,6 +31,9 @@ Implementation of phpMyAdmin for SME Server.
 Access with admin username/password via: https://yourdomain/phpmyadmin.
 
 %changelog
+* Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 4.0.10.2-16.sme
+- Fix e-smith references in smeserver-phpmyadmin [SME: 12732]
+
 * Sat Sep 07 2024 cvs2git.sh aka Brian Read <brianr@koozali.org> 4.0.10.2-15.sme
 - Roll up patches and move to git repo [SME: 12338]
 
