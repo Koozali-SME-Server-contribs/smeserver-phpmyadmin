@@ -31,6 +31,7 @@
 
     # Location overrides Directory for access control and default is RequireAny
     # we need to repeat the Require ip section for both context to filter both admin and multiuser access.
+    if ("$adminaccess" eq "enabled"){
     $OUT .= qq(
 <Location /phpmyadmin>
     AuthName "phpmyadmin"
@@ -43,10 +44,12 @@
     $OUT .= (($phpmyadmin{access} || 'private' ) eq "public" ) ?  "      Require all granted": "      Require ip $localAccess $externalSSLAccess";
     $OUT .= qq(
     </RequireAll>
-</Location>) if "$adminaccess" eq "enabled";
+</Location>) ;
+    }
 
     $OUT .= qq(
 <Directory /usr/share/phpMyAdmin>
+    AddDefaultCharset UTF-8
     SSLRequireSSL
     Options -Indexes
     AllowOverride None
@@ -57,10 +60,12 @@
     </RequireAll>
     );
 
-  # we do not want people to mess with this for the moment
-  my $version =  '74';
+    # we unset CSP from httpd to allow phpmyadmin to do its own 
+    $OUT .= "    Header unset Content-Security-Policy\n";
+    # we do not want people to mess with this for the moment
+    my $version =  '83';
 
-  $OUT .= qq(
+    $OUT .= qq(
     AddType application/x-httpd-php .php 
     <FilesMatch .php\$\>
       SetHandler "proxy:unix:/var/run/php-fpm/php$version-phpmyadmin.sock|fcgi://localhost"
@@ -87,7 +92,16 @@
 
 <Directory /usr/share/phpMyAdmin/setup/frames/>
     Require all denied
-</Directory>);
+</Directory>
+
+# This configuration prevents mod_security at phpMyAdmin directories from
+# filtering SQL etc.  This may break your mod_security implementation.
+<IfModule mod_security.c>
+    <Directory /usr/share/phpMyAdmin/>
+        SecRuleInheritance Off
+    </Directory>
+</IfModule>
+);
 
   }
     else 

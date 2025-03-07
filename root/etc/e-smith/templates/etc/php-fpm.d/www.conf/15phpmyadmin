@@ -1,6 +1,6 @@
 {
 
-if ($PHP_VERSION eq '74'){
+if ($PHP_VERSION eq '83'){
   if (($phpmyadmin{'status'} || 'disabled') eq 'enabled'){
     my $max_upload_size = ($phpmyadmin{MaxUploadSize} || '100M');# 104857600 bytes
     $max_upload_size .= 'M' if ($max_upload_size =~ m/^\d+$/);
@@ -17,8 +17,8 @@ if ($PHP_VERSION eq '74'){
     my $start_servers = $phpmyadmin{'PHPstartServers'} || 6;
     my $max_spare_servers = $phpmyadmin{'PHPmaxServers'} || 8;
     my $max_requests = $phpmyadmin{'PHPmaxRequests'} || 1000;
-    $min_spare_servers = ( $min_spare_servers > $max_spare_servers ) ? printf("%.0f",$max_spare_servers/2) : $min_spare_servers;
-    $start_servers = ( $start_servers > $max_spare_servers ) ? printf("%.0f", $max_spare_servers /2 +  $min_spare_servers/2  ) : $start_servers;
+    $min_spare_servers = ( $min_spare_servers > $max_spare_servers ) ? sprintf("%.0f", $max_spare_servers/2) : $min_spare_servers;
+    $start_servers = ( $start_servers > $max_spare_servers ) ? sprintf("%.0f", $max_spare_servers/2 + $min_spare_servers/2 ) : $start_servers;
     my $id = 'phpmyadmin'; # Note the package is phpMyAdmin
     $OUT .=<<"_EOF";
 
