@@ -19,10 +19,10 @@ for my $event (qw(
     templates2events("/etc/httpd/conf/httpd.conf", $event);
     templates2events("/etc/phpMyAdmin/config.inc.php", $event);
     templates2events("/etc/e-smith/sql/init/phpmyadmin", $event);
-    templates2events("/etc/opt/remi/php74/php-fpm.d/www.conf", $event);
+    templates2events("/etc/opt/remi/php83/php-fpm.d/www.conf", $event);
     safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/mysql.init");;
     safe_symlink("sigusr1", "root/etc/e-smith/events/$event/services2adjust/httpd-e-smith");
-    safe_symlink("reload-or-restart", "root/etc/e-smith/events/$event/services2adjust/php74-php-fpm");
+    safe_symlink("reload-or-restart", "root/etc/e-smith/events/$event/services2adjust/php83-php-fpm");
 }
 # PHP header and footer
  safe_symlink("/etc/e-smith/templates-default/template-begin-php", "root/etc/e-smith/templates/etc/phpMyAdmin/config.inc.php/template-begin");
