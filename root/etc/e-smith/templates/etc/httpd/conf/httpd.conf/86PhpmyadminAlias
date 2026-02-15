@@ -36,8 +36,21 @@
 <Location /phpmyadmin>
     AuthName "phpmyadmin"
     AuthType Basic
-    AuthBasicProvider external
-    AuthExternal pwauth
+    TKTAuthLoginURL /server-common/cgi-bin/login
+    TKTAuthUnauthURL /server-common/cgi-bin/logout
+    TKTAuthIgnoreIP on
+    SetEnvIf Referer "^(.*)\$" ORIG_REFERER=\$1
+    RequestHeader set X-Original-Referer "\%{ORIG_REFERER}e" env=ORIG_REFERER
+    SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=\$1
+    SetEnvIfNoCase Cookie ".*auth_tkt=(.*);?" HTTP_AUTH_TKT=\$1
+);
+    my $ManagerTimeout = ${'httpd-admin'}{ManagerTimeout} || "30m";
+    $OUT .= "    TKTAuthTimeout $ManagerTimeout\n";
+    my $Cookie = ${'httpd-admin'}{Cookie} || "disabled";
+    $OUT .= "    TKTAuthCookieExpires $ManagerTimeout\n" if "$Cookie" eq "enabled";
+    my $ManagerTimeoutReset = ${'httpd-admin'}{ManagerTimeoutReset} || "0.66";
+    $OUT .= "    TKTAuthTimeoutRefresh $ManagerTimeoutReset\n";
+    $OUT .= qq(
     <RequireAll>
       require user admin
       );
