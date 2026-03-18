@@ -6,7 +6,7 @@ Summary: phpMyAdmin for SME Server
 %define name smeserver-phpmyadmin
 Name: %{name}
 %define version 5.2.1
-%define release 3
+%define release 4
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -31,6 +31,10 @@ Implementation of phpMyAdmin for SME Server.
 Access with admin username/password via: https://yourdomain/phpmyadmin.
 
 %changelog
+* Wed Mar 18 2026 Brian Read <brianr@koozali.org> 5.2.1-4.sme
+- Add empty lex file [SME: 13474]
+- Make menu heading System (stops it moving around) [SME: 13474]
+
 * Sat Feb 14 2026 Jean-Philippe Pialasse <jpp@koozali.org> 5.2.1-3.sme
 - authTKT login + smanager access
 

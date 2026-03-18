@@ -1,7 +1,7 @@
 package SrvMngr::Controller::Phpmyadmin;
 
 #----------------------------------------------------------------------
-# heading     : Administration
+# heading     : System
 # description : PhpMyAdmin
 # navigation  : 4000 4200
 #----------------------------------------------------------------------
